@@ -4,6 +4,9 @@
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/chasis_boceto_basico_3d.png)  
 Con el soporte para las ruedas:
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/chasis_boceto_soporteruedas.png)
+## Detalles
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/chasis_boceto_detalles.png)
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/chasis_boceto_detalles_2.png)
 
 # Ruedas
 
