@@ -12,3 +12,7 @@ Con el soporte para las ruedas:
 
 Nuestra idea es poner 4 ruedas de 5 cm de radio o 6 ruedas de 4 cm de radio.  
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/ruedas%20boceto_basico.png)
+
+# Faros delanteros
+
+# Luces traseras
