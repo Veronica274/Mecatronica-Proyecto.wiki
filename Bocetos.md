@@ -20,4 +20,6 @@ Nuestra idea es poner 4 ruedas de 5 cm de radio o 6 ruedas de 4 cm de radio.
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/img2.png)
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/img3.png)
 
-# Luces traseras
+# Pinza
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/medidas_base_mas_gear.png)
