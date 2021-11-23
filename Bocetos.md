@@ -36,6 +36,14 @@ En un principio, la idea era hacer un diseño distinto, con un sólo engranaje q
 
 El diseño actual tiene una base sobre la irán colocados dos engranajes. En uno de ellos, habrá un acople para poder insertar el cabezal del servo, lo que hará que, al girar el servo, se mueva el engranaje y por ende se mueva también el segundo de ellos. El movimiento de estas dos piezas hará que se muevan los "brazos" de la pinza, lo que les permitirá agarrar objetos y soltarlos, o moverlos de un sitio a otro.
 
+A continuación se muestra el diseño del servo-motor con el engranaje al que irá acoplado:
+
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/vista1_engranaje_servo.png)
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/vista_2_engranaje_servo.png)
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/vista3_engranaje_servo.png)
+
+Diseño más avanzado de la pinza:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/pinza_servo_engranaje.png)
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/pinza_engranaje_servo_2.png)
+
