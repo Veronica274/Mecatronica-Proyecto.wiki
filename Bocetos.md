@@ -24,6 +24,10 @@ Nuestra idea es poner 4 ruedas de 5 cm de radio o 6 ruedas de 4 cm de radio.
 
 El diseño de esta pinza no es ni mucho algo fuera de lo normal, hay muchos diseños parecidos. Sin embargo, se está diseñando desde cero, lo que hace que su diseño y modelado sea más complicado de lo que parece.
 
+Primeras medidas:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/medidas_base_mas_gear.png)
+
 El servo que vamos a utilizar para el movimiento de cerrado y abierto de la pinza es un servo Futaba s3003:
 
 ("Insertar servo con mediadas")
@@ -32,6 +36,6 @@ En un principio, la idea era hacer un diseño distinto, con un sólo engranaje q
 
 El diseño actual tiene una base sobre la irán colocados dos engranajes. En uno de ellos, habrá un acople para poder insertar el cabezal del servo, lo que hará que, al girar el servo, se mueva el engranaje y por ende se mueva también el segundo de ellos. El movimiento de estas dos piezas hará que se muevan los "brazos" de la pinza, lo que les permitirá agarrar objetos y soltarlos, o moverlos de un sitio a otro.
 
-![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/vista_engranaje_servo.png)
-![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/vista_engranaje_servo2.png)
-![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/vista_engranaje_servo3.png)
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/vista1_engranaje_servo.png)
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/vista_2_engranaje_servo.png)
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/vista3_engranaje_servo.png)
