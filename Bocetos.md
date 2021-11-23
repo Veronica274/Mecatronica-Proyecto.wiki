@@ -22,4 +22,9 @@ Nuestra idea es poner 4 ruedas de 5 cm de radio o 6 ruedas de 4 cm de radio.
 
 # Pinza
 
-![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/medidas_base_mas_gear.png)
+El diseño de esta pinza no es ni mucho algo fuera de lo normal, hay muchos diseños parecidos. Sin embargo, se está diseñando desde cero, lo que hace que su diseño y modelado sea más complicado de lo que parece.
+
+El servo que vamos a utilizar para el movimiento de cerrado y abierto de la pinza es un servo Futaba s3003:
+("Instertar servo con mediadas")
+
+
