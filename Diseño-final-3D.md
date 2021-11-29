@@ -3,7 +3,8 @@ En esta sección pondremos la versión final de las piezas y partes que componen
 # Chasis
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/chasis.png)
 
-Podemos ver en mayor detalle la forma de juntar las ruedas con el chasis. En el caso de las ruedas frontales se unen con la ayuda del servo y en el caso de las ruedas traseras con la ayuda de una pieza diseñada.  
+Podemos ver en mayor detalle la forma de juntar las ruedas con el chasis. En el caso de las ruedas frontales se unen con la ayuda del servo y en el caso de las ruedas traseras con la ayuda de una pieza diseñada.
+
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/chasis_detalles.png)
 
 # Ruedas
