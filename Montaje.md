@@ -1,0 +1,1 @@
+En esta página mostramos el montaje de nuestro robot y los problemas que hemos ido teniendo en el trascurso de este.
