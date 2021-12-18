@@ -14,6 +14,10 @@ Podemos ver en mayor detalle la forma de juntar las ruedas con el chasis. En el 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/chasis_detalles.png)
 
 # Ruedas
+A la hora de diseñar las ruedas decidimos elegir primero la junta tórica que íbamos a usar para poder diseñar las ruedas en base a ella. Nos decantamos por la [siguiente](https://www.amazon.es/gp/product/B07JGJRXND/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1):
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/junta_torica.png)
+
 Para las [ruedas delanteras](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_servo.FCStd):
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_delanteras.png)
 y para las [ruedas traseras](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_servo2.FCStd):
