@@ -26,7 +26,7 @@ Para realizar la hendidura sobre la que se va a superponer la junta tórica tuvi
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/sketch_ruedas.png)
 
-Las medidas de la base de las ruedas nos quedarían de la siguiente manera:
+Por tanto, las medidas de la base de las ruedas nos quedarían de la siguiente manera:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/medida_ruedas.png)
 
