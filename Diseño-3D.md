@@ -7,6 +7,9 @@ Podemos ver en mayor detalle la forma de juntar las ruedas con el chasis. En el 
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/chasis_detalles.png)
 
+En la siguiente imágen vemos las medidas del chasis:
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/chasis_medidas.png)
+
 # Ruedas
 Para las ruedas delanteras:
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_delanteras.png)
