@@ -3,7 +3,7 @@ En esta sección pondremos la versión final de las piezas y partes que componen
 # [Chasis](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/chasis_v2.FCStd)
 El chasis está diseñado de manera que quepa en su interior una protoboard, la placa y el soporte de un futuro brazo.
 
-![hola](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/chasis.png)
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/chasis.png)
 
 En la siguiente imágen vemos sus medidas:
 
