@@ -1,7 +1,7 @@
 Esta sección está dedicada a mostrar la versión final 3D de las piezas y partes que componen nuestro robot. Todos los diseños han sido realizados en [FreeCAD](https://www.freecadweb.org/).
 
 # [Chasis](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/chasis_v2.FCStd)
-El chasis está diseñado de manera que quepa en su interior una protoboard, la placa y el soporte de un futuro brazo.
+El chasis ha sido diseñado con la idea de que quepa en su interior una protoboard, la placa y el soporte de un futuro brazo.
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/chasis.png)
 
