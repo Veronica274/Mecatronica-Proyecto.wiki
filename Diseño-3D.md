@@ -22,6 +22,10 @@ Pese a que las ruedas traseras y las ruedas delanteras tienen un diseño diferen
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/rueda_general.png)
 
+Para realizar la hendidura sobre la que se va a superponer la junta tórica tuvimos que realizar el siguiente sketch:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/sketch_ruedas.png)
+
 A la hora de diseñar la rueda delantera hice uso del [archivo FreeCad de la corona de 4 brazos del servo](https://github.com/Obijuan/printbot_part_library/raw/master/servos/SpringRC-SM-S4303R/SM-S4303R-4-arm-horn.fcstd) que íbamos a utilizar.
 
 Quedándonos un diseño para las [ruedas delanteras](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_servo.FCStd):
