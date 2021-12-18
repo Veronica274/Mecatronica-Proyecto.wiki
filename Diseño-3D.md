@@ -50,5 +50,7 @@ En el caso de la rueda trasera no necesitamos variar la base de las ruedas vista
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/teaching_rueda_loca.png)
 
+(hacer)
+
 y para las [ruedas traseras](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_servo2.FCStd):
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_traseras.png)
