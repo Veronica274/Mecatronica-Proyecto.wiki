@@ -58,7 +58,7 @@ Comenzamos realizando el sketch de nuestra versión de la pieza que iba a soport
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/sketch_rueda_loca.png)
 
-TRas extruir el sketch y agregar un par de cubos y cortes, podemos ver el resuultado final en la siguiente imagen:
+Tras extruir el sketch y agregar un par de cubos y cortes, podemos ver el resuultado final en la siguiente imagen:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_rueda_loca.png)
 
