@@ -80,6 +80,9 @@ El diseño de esta pinza no es ni mucho algo fuera de lo normal, hay muchos dise
 
 El servo que vamos a utilizar para el movimiento de cerrado y abierto de la pinza es un servo Futaba s3003:
 
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista3_servo_futaba.png)
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista2_servo_futaba.png)
+
 En un principio, la idea era hacer un diseño distinto, con un sólo engranaje que empujara una especie de plataforma dentada, y enconces esta movía la pinza. El diseño sobre papel se tenía muy bien propuesto, pero a la hora de diseñarlo en Freecad, para poder hacer la base serrada (el rectángulo empujado por el engranaje), ví que se necesitaba una plataforma de trabajo aparte en la aplicación de diseño. Intenté instalarla de muchas formas, pero no conseguí que apareciera ni que fuera funcional al arrancar Freecad, por lo que decidí cambiar el diseño de la pinza.
 
 El diseño actual tiene una base sobre la irán colocados dos engranajes. En uno de ellos, habrá un acople para poder insertar el cabezal del servo, lo que hará que, al girar el servo, se mueva el engranaje y por ende se mueva también el segundo de ellos. El movimiento de estas dos piezas hará que se muevan los "brazos" de la pinza, lo que les permitirá agarrar objetos y soltarlos, o moverlos de un sitio a otro.
