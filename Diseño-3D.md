@@ -99,6 +99,17 @@ La pieza de la base completa con el servo tendría este aspecto:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista5_base_pinza.png)
 
+## Pieza engranaje-servo
+
+Esta pieza está diseñada para adaptarse al cabezal del servo y así, cuando se mueva este, gracias al engranaje, la pieza pueda mover a su vez su pieza gemela, la cual sólo se mueve gracias al movimiento de esta.
+
+<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista1_pieza_engranaje_servo.png" width="430" height="250"> <img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista2_pieza_engranaje_servo.png" width="430" height="250">
+
+Y este sería el resultado:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista3_pieza_engranaje_servo.png)
+
+
 
 
 
