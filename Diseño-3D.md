@@ -76,4 +76,13 @@ al agregar la pieza diseñada a la rueda obtendríamos el siguiente resultado:
 
 # Pinza
 
+El diseño de la pinza ha sido modificado varias veces desde su idea inicial como se puede ver en el apartado de "Bocetos", sin embargo se ha conseguido hacer un diseño óptimo y a medida.
+
+Debido a falta de recursos y tiempo, como el hecho de no disponer de una impresora 3D propia, o el hecho de que las piezas tardaran de media unas dos horas en imprimirse, esta pieza no se ha podido imprimir ni comprobar su funcionamiento. De todos modos, se va a proceder a explicar las piezas y componentes que la componen así como su diseño en la aplicación FreeCad.
+
+## Base
+
+La base de la pinza es la parte donde se permitirá la conexión del servo con las piezas-engranaje. Así mismo es la pieza mediante la cual se une al chásis, ya que, de haber sido impresa, iría en la parte delantera del robot.
+
+
 
