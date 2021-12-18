@@ -32,7 +32,7 @@ Por tanto, las medidas de la base de las ruedas nos quedarían de la siguiente m
 
 ## [Ruedas Frontales](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_delanteras.png)
 
-Para continuar con el diseño de la rueda delantera notamos la diferencia principal con respecto a la base explicada anteriormente. En esta en concreto era necesario que se sujetase al servo. Por ello, a la hora de diseñarla hicimos uso del [archivo FreeCad de la corona de 4 brazos del servo](http://www.iearobotics.com/wiki/index.php?title=Freecad:_Corona_de_4_brazos_Servo_SM-S4303R) que íbamos a utilizar. Con este y la función cut de FreeCAD realizamos el orificio de la rueda en el que colocaríamos la corona del servo. Quedándonos una rueda de la siguiente manera:
+Para continuar con el diseño de la rueda delantera destacamos la diferencia principal con respecto a la base explicada anteriormente. En esta en concreto era necesario que se sujetase al servo. Por ello, a la hora de diseñarla hicimos uso del [archivo FreeCad de la corona de 4 brazos del servo](http://www.iearobotics.com/wiki/index.php?title=Freecad:_Corona_de_4_brazos_Servo_SM-S4303R) que íbamos a utilizar. Con este y la función cut de FreeCAD realizamos el orificio de la rueda en el que colocaríamos la corona del servo. Quedándonos una rueda de la siguiente manera:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_rueda_delantera.png)
 
