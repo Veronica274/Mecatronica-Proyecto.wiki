@@ -76,7 +76,9 @@ al agregar la pieza diseñada a la rueda obtendríamos el siguiente resultado:
 
 # Pinza
 
-El diseño de la pinza ha sido modificado varias veces desde su idea inicial como se puede ver en el apartado de "Bocetos", sin embargo se ha conseguido hacer un diseño óptimo y a medida.
+En un principio, la idea era hacer un diseño distinto, con un sólo engranaje que empujara una especie de plataforma dentada, y enconces esta movía la pinza. El diseño sobre papel se tenía muy bien propuesto, pero a la hora de diseñarlo en Freecad, para poder hacer la base serrada (el rectángulo empujado por el engranaje), ví que se necesitaba una plataforma de trabajo aparte en la aplicación de diseño. Intenté instalarla de muchas formas, pero no conseguí que apareciera ni que fuera funcional al arrancar Freecad, por lo que decidí cambiar el diseño de la pinza.
+
+El diseño actual tiene una base sobre la irán colocados dos engranajes. En uno de ellos, habrá un acople para poder insertar el cabezal del servo, lo que hará que, al girar el servo, se mueva el engranaje y por ende se mueva también el segundo de ellos. El movimiento de estas dos piezas hará que se muevan los "brazos" de la pinza, lo que les permitirá agarrar objetos y soltarlos, o moverlos de un sitio a otro.
 
 Debido a falta de recursos y tiempo, como el hecho de no disponer de una impresora 3D propia, o el hecho de que las piezas tardaran de media unas dos horas en imprimirse, esta pieza no se ha podido imprimir ni comprobar su funcionamiento. De todos modos, se va a proceder a explicar las piezas y componentes que la componen así como su diseño en la aplicación FreeCad.
 
