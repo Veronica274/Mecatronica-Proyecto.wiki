@@ -43,6 +43,7 @@ la medida de los agujeros que nos permitirán poner los tornillos que aseguren l
 Quedándonos un diseño para las [ruedas delanteras](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_servo.FCStd) que se sujetarán de la siguiente manera:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_delanteras.png)
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_rueda%20delantera_servo.png)
 
 ## [Ruedas Traseras](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_traseras.png)
 
