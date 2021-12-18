@@ -118,6 +118,14 @@ Esta pieza es mediante la cual el robot va a poder mover o agarrar cosas:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista3_pieza_arriba.png)
 
+## Diseño final de la pinza
+
+Finalmente este es el diseño final de la pinza:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista1_final_pinza.png)
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista2_final_pinza.png)
+
+
 
 
 
