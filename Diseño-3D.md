@@ -26,7 +26,7 @@ Para realizar la hendidura sobre la que se va a superponer la junta tórica tuvi
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/sketch_ruedas.png)
 
-Por tanto, las medidas de la base de las ruedas nos quedarían de la siguiente manera:
+Por tanto, las [medidas](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/medida_ruedas.png) de la base de las ruedas nos quedarían de la siguiente manera:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/medida_ruedas.png)
 
@@ -36,7 +36,7 @@ Para continuar con el diseño de la rueda delantera destacamos la diferencia pri
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_rueda_delantera.png)
 
-la medida de los agujeros que nos permitirán poner los tornillos que aseguren la pieza al servo es la siguiente:
+la [medida](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_medidas_rueda_delantera.png) de los agujeros que nos permitirán poner los tornillos que aseguren la pieza al servo es la siguiente:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_medidas_rueda_delantera.png)
 
@@ -58,11 +58,11 @@ Comenzamos realizando el sketch de nuestra versión de la pieza que iba a soport
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/sketch_rueda_loca.png)
 
-Tras extruir el sketch y agregar un par de cubos y cortes, podemos ver el resuultado final en la siguiente imagen:
+Tras extruir el sketch y agregar un par de cubos y cortes, podemos ver el resultado final en la siguiente imagen:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_rueda_loca.png)
 
-y las medidas utilizadas:
+y las [medidas](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_medidas_rueda_loca.png) utilizadas:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_medidas_rueda_loca.png)
 
