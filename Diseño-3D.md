@@ -94,7 +94,7 @@ Y aquí podemos ver cómo se acopla el servo y las medidas:
 
 La pieza de la base completa con el servo tendría este aspecto:
 
-<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista6_base_pinza.png" width="430" height="250">
+<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista6_base_pinza.png" width="430" height="250"/>
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista5_base_pinza.png)
 
 
