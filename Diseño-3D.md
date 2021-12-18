@@ -85,7 +85,7 @@ Debido a falta de recursos y tiempo, como el hecho de no disponer de una impreso
 La base de la pinza es la parte donde se permitirá la conexión del servo con las piezas-engranaje. Así mismo es la pieza mediante la cual se une al chásis, ya que, de haber sido impresa, iría en la parte delantera del robot.
 
 
-<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista1_base_pinza.png" width="48">
+<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista1_base_pinza.png" width="200" height="200">
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista2_base_pinza.png)
 
 Y aquí podemos ver cómo se acopla el servo y las medidas:
