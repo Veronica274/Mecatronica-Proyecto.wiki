@@ -58,7 +58,7 @@ Comenzamos realizando el sketch de nuestra versión de la pieza que iba a soport
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/sketch_rueda_loca.png)
 
-Tras extruir el sketch y agregar un par de cubos y cortes, podemos ver el resultado final en la siguiente imagen:
+Tras extruir el sketch y agregar un par de cubos y cortes, podemos ver el [resultado final](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/pieza_rueda_loca.FCStd) en la siguiente imagen:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_rueda_loca.png)
 
@@ -66,7 +66,10 @@ y las [medidas](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_medidas_rueda_loca.png)
 
-(hacer)
+Como hemos dicho, las [ruedas traseras](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_servo2.FCStd) no necesitan variaciones por lo que simplemente quedarían así:
 
-y para las [ruedas traseras](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_servo2.FCStd):
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_traseras.png)
+
+al agregar la pieza diseñada a la rueda obtendríamos el siguiente resultado:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_rueda_trasera_pieza.png)
