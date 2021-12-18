@@ -109,6 +109,16 @@ Y este sería el resultado:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista3_pieza_engranaje_servo.png)
 
+## Pieza de arriba
+
+Esta pieza es mediante la cual el robot va a poder mover o agarrar cosas:
+
+<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista1_pieza_arriba.png" width="430" height="250"> <img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista2_pieza_arriba.png" width="430" height="250">
+
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista3_pieza_arriba.png.png)
+
+
 
 
 
