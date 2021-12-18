@@ -9,7 +9,7 @@ En la siguiente imágen vemos sus medidas:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/chasis_medidas.png)
 
-Podemos ver en mayor detalle la forma de juntar las ruedas con el chasis. En el caso de las ruedas frontales se unen con la ayuda del servo que se unirá al chasis mediante bridas. Por otro lado, en el caso de las ruedas traseras, estas se sujetarán con la ayuda de una pieza diseñada que permita el uso de estas como una rueda loca.
+Podemos ver en mayor detalle la forma de juntar las ruedas con el chasis. En el caso de las ruedas frontales se unen con la ayuda del servo que se unirá al chasis mediante bridas. Por otro lado, en el caso de las ruedas traseras, estas se sujetarán con la ayuda de una pieza diseñada que permita que se usen como una rueda loca.
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/chasis_detalles.png)
 
