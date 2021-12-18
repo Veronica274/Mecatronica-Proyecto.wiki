@@ -58,6 +58,14 @@ Comenzamos realizando el sketch de nuestra versión de la pieza que iba a soport
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/sketch_rueda_loca.png)
 
+TRas extruir el sketch y agregar un par de cubos y cortes, podemos ver el resuultado final en la siguiente imagen:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_rueda_loca.png)
+
+y las medidas utilizadas:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_medidas_rueda_loca.png)
+
 (hacer)
 
 y para las [ruedas traseras](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_servo2.FCStd):
