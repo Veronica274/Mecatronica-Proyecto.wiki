@@ -10,8 +10,10 @@ Como resultado no obtuvimos lo esperado, la rueda quedó de la siguiente manera:
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/primera_rueda_resultado.jpg)
 
 Esto fué debido a que, a la hora de generar el archivo que le enviábamos a la impresora para que ésta imprimiese la pieza, dejamos todos los parámetros como venían por defecto. Esto implicó imprimir en tipo Brim, lo que hacía que se imprimiese un soporte por debajo de toda nuestra pieza. Además, la imprimimos de manera que la parte que tenía el agujero para el cabezal del servo estuviese boca abajo, por ello el soporte tapaba todo. En la siguiente imagen podemos verlo:
+
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/app_imprimir_mal_resaltado.png)
 
 Lo correcto hubiese sido imprimir con el tipo Skirt en lugar de Brim de la siguiente manera:
+
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/app_imprimir_corregida_resaltado.png)
 vemos resaltado a la izquierda donde podemos rotar la pieza para que la parte con la hendidura para el cabezal quede boca arriba. Por otro lado, vemos resaltado a la derecha como está seleccionado el tipo correcto. 
