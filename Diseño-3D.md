@@ -86,9 +86,8 @@ La base de la pinza es la parte donde se permitirá la conexión del servo con l
 
 
 <img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista1_base_pinza.png" width="500" height="400">
+<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista2_base_pinza.png" width="500" height="400">
 
-
-![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista2_base_pinza.png)
 
 Y aquí podemos ver cómo se acopla el servo y las medidas:
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista3_base_pinza.png)
