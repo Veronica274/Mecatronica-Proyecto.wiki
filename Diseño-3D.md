@@ -73,3 +73,7 @@ Como hemos dicho, las [ruedas traseras](https://github.com/Veronica274/Mecatroni
 al agregar la pieza diseñada a la rueda obtendríamos el siguiente resultado:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_rueda_trasera_pieza.png)
+
+# Pinza
+
+
