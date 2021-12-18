@@ -18,7 +18,9 @@ A la hora de diseñar las ruedas decidimos elegir primero la junta tórica que �
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/junta_torica.png)
 
-Para las [ruedas delanteras](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_servo.FCStd):
+A la hora de diseñar la rueda delantera hice uso del [archivo FreeCad de la corona de 4 brazos del servo](https://github.com/Obijuan/printbot_part_library/raw/master/servos/SpringRC-SM-S4303R/SM-S4303R-4-arm-horn.fcstd) que íbamos a utilizar.
+
+Quedándonos un diseño para las [ruedas delanteras](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_servo.FCStd):
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_delanteras.png)
 y para las [ruedas traseras](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_servo2.FCStd):
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_traseras.png)
