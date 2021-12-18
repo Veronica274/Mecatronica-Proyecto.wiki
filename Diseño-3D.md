@@ -46,5 +46,9 @@ Quedándonos un diseño para las [ruedas delanteras](https://github.com/Veronica
 
 ## [Ruedas Traseras](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_traseras.png)
 
+En el caso de la rueda trasera no necesitamos variar la base de las ruedas vista anteriormente, pero si diseñar una pieza que nos permita que las ruedas traseras funcionen como una especie de rueda loca que pueda girar en cualquier dirección y se agarre al chasis. Para diseñarla nos inspiramos en la rueda loca que vimos en la asignatura y que podemos encontrar en la [wiki](https://github.com/myTeachingURJC/Mecatronica/wiki/S4:-Estructuras-mec%C3%A1nicas-(III)) de esta:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/teaching_rueda_loca.png)
+
 y para las [ruedas traseras](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_servo2.FCStd):
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_traseras.png)
