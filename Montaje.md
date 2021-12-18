@@ -7,5 +7,4 @@ En la siguiente imagen vemos el primer intento de impresión de una de las rueda
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/primera_rueda_impresi%C3%B3n.jpg)
 
 Como resultado no obtuvimos lo esperado, la rueda quedó de la siguiente manera:
-
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/primera_rueda_resultado.jpg)
