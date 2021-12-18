@@ -11,7 +11,7 @@ En la siguiente imágen vemos las medidas del chasis:
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/chasis_medidas.png)
 
 # Ruedas
-Para las ruedas delanteras:
+Para las [ruedas delanteras](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_servo.FCStd):
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_delanteras.png)
-y para las ruedas traseras:
+y para las [ruedas traseras](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_servo2.FCStd):
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/ruedas_traseras.png)
