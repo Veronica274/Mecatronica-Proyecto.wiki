@@ -54,7 +54,7 @@ En el caso de la rueda trasera no necesitamos variar la base de las ruedas vista
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/teaching_rueda_loca.png)
 
-Comenzamos realizando el sketch de nuestra versión de la pieza que iba a soportar la rueda y que tiene la siguiente forma:
+Comenzamos realizando el sketch de nuestra versión de la pieza que iba a soportar la rueda y que quedó con la siguiente forma:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/sketch_rueda_loca.png)
 
