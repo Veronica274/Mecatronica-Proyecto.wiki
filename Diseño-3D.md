@@ -36,7 +36,7 @@ Para continuar con el diseño de la rueda delantera notamos la diferencia princi
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_rueda_delantera.png)
 
-con las siguientes medidas:
+la medida de los agujeros que nos permitirá poner los tornillo sque aseguren la pieza al servo es la siguiente:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_medidas_rueda_delantera.png)
 
