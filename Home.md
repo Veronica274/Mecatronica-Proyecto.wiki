@@ -8,17 +8,15 @@ Somos [Verónica Tornero Ecija](https://github.com/Veronica274) e [Irene Bandera
 
 # Nuestro proyecto
 
-Este robot que hemos diseñado y creado se basa en la idea de construir un robot desde 0 para la asignatura de Mecatrónica del grado de Ingeniería en Robótica Software. 
-
 En la wiki publicaremos nuestro progreso con el robot así como las dificultades que hayamos tenido a la hora de diseñarlo y montarlo.
 
 ## Índice
 
-* **Bocetos:** los bocetos iniciales o ideas principales del diseño y funcionamiento del robot.
-* **Diseño 3D:**  las piezas finales junto con su diseño 3D.
+* **Bocetos:** figuras iniciales o ideas principales del diseño y funcionamiento del robot.
+* **Diseño 3D:**  piezas finales junto con su diseño 3D.
 * **Diseño software:** explicación del código usado para realizar el movimiento del robot además de otras funciones como es la iluminación de los faros.
-* **Materiales:** los materiales utilizados para llevar a cabo la creación del robot.
-* **Montaje:** un apartado redactado en forma de diario sobre el montaje hardware del robot.
+* **Materiales:** componentes utilizados para llevar a cabo la creación del robot.
+* **Montaje:** apartado redactado en forma de diario sobre el montaje hardware del robot.
 * **Resultado y ejecución final:** como su nombre indica, imágenes y vídeos finales del diseño y funcionamiento del coche.
 
 
