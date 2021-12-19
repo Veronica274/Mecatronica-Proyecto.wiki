@@ -18,4 +18,4 @@ El multiplexor selecciona qué posición se le envía al servo, y dependiendo de
 
 ## Sensor IR y Zumbador
 
-<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/codigo_zumbador_ir1.png" width="600" height="500">
+<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/codigo_zumbador_ir1.png" width="700" height="500">
