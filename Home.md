@@ -1,5 +1,4 @@
-![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/titulos/home.jpg | width=100)
-<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/titulos/home.jpg" width="200"/>
+<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/titulos/home.jpg" width="2000"/>
 
 # Bienvenidos!
 
