@@ -22,7 +22,7 @@ El multiplexor selecciona qué posición se le envía al servo, y dependiendo de
 
 Además del funcionamiento general de un robot móvil de este estilo; que se mueva en distintas direcciones (lo cual se explicará más adelante) y el movimiento de abrir y cerrar de la pinza, decidimos que tuviera un funcionamiento adicional semejante al de un cláxon. Gracias a un sensor de proximidad y a un zumbador, programamos un código de tal manera que si el sensor IR detectase un obstáculo, el zumbador emitiese un sonido.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ajFCWlzz0R0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[linkname](https://www.youtube.com/watch?v=ajFCWlzz0R0)
 
 Aquí está el código que usamos:
 
