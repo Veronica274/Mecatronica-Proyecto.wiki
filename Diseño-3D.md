@@ -80,7 +80,7 @@ El diseño de esta pinza no es ni mucho algo fuera de lo normal, hay muchos dise
 
 El servo que vamos a utilizar para el movimiento de cerrado y abierto de la pinza es un servo Futaba s3003:
 
-Se cogió el diseño de la página x y su archivo es es el siguiente: ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/Futaba3003.FCStd):
+Se cogió el diseño de la página x y su archivo es es el siguiente: [archivo servo](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/Futaba3003.FCStd):
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista3_servo_futaba.png)
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista2_servo_futaba.png)
