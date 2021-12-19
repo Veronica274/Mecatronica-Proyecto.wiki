@@ -22,7 +22,7 @@ A la hora de diseñar las ruedas decidimos elegir primero la junta tórica que �
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/junta_torica.png)
 
-Pese a que las ruedas traseras y las ruedas delanteras tienen un diseño diferente debido a que sus maneras de acoplarse al chasis son diferentes, la base es la misma:
+Pese a que las ruedas traseras y las ruedas frontales tienen un diseño diferente debido a que sus maneras de acoplarse al chasis son diferentes, la base es la misma:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/rueda_general.png)
 
