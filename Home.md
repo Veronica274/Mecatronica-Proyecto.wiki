@@ -8,7 +8,8 @@ Somos [Verónica Tornero Ecija](https://github.com/Veronica274) e [Irene Bandera
 
 # Nuestro proyecto
 
-En la wiki publicaremos nuestro progreso con el robot así como las dificultades que hayamos tenido a la hora de diseñarlo y montarlo.
+Consiste en el desarrollo de un robot inspirado en los famosos Rover de Marte. NUestro plan es poder agregarle sensores y actuadores que, además de su movimiento, permitan al robot realizar mas tareas.
+En la wiki publicaremos nuestro progreso con el robot, así como las dificultades que hayamos tenido a la hora de diseñarlo y montarlo.
 
 ## Índice
 
