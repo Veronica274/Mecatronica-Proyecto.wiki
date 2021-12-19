@@ -22,7 +22,7 @@ El multiplexor selecciona qué posición se le envía al servo, y dependiendo de
 
 ## Sensor IR y Zumbador
 
-Además del funcionamiento general de un robot móvil de este estilo; que se mueve en distintas direcciones (lo cual se explicará más adelante) y el movimiento de abrir y cerrar de la pinza, decidimos que tuviera un funcionamiento adicional semejante al de un cláxon. Gracias a un sensor de proximidad y a un zumbador, programamos un código de tal manera que si el sensor IR detectase un obstáculo, el zumbador emitiese un sonido.
+Además del funcionamiento general de un robot móvil de este estilo; que se mueve en distintas direcciones (lo cual se explicará más adelante) y el movimiento de abrir y cerrar de la pinza, decidimos que tuviera un funcionamiento adicional semejante al de un cláxon. Gracias a un sensor de proximidad y a un zumbador, programamos un código de tal manera que si el sensor IR detectaba un obstáculo, el zumbador emitiese un sonido.
 
 [Vídeo demostración funcionamiento del zumbador](https://www.youtube.com/watch?v=ajFCWlzz0R0)
 
