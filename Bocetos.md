@@ -1,4 +1,6 @@
+<p align="center">
 <img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/titulos/bocetos.jpg" width="700"/>
+</p>
 
 En este apartado iremos poniendo las primeras ideas de diseños y medidas, aunque pueden estar sujetas a cambios.
 
