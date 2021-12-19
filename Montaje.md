@@ -38,3 +38,7 @@ Tras esto decidimos acoplar la rueda al servo pero no pudimos porque la impresor
 Tras poner los tornillos y las bridas nuesreas ruedas frontales quedaron encajadas de la siguiente manera:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/ruedas_frontales_montadas.JPG)
+
+Con esto hecho nos pusimos a imprimir nuestra pieza de acople de las ruedas traseras al chasis:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/pieza_rueda_loca_impresion.jpg)
