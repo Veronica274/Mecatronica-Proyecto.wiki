@@ -59,6 +59,6 @@ Con esto ya teníamos nuestro, aún sin montar, chasis y sus, finalmente, tres r
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/chasis_ruedas.jpeg)
 
-Ya con la base hecha nos pusimos a montar nuestro chasis. Utilizamos el contrachapado como material, ya que, pesaba poco pero tenía la resistencia que necesitábamos, y era facil de cortar. Serramos hasta obtener las piezas del tamaño deseado y tras esto las lijamos. Para que tuviese un aspecto mas bonito decidimos pegarle con una pistola de pegamento goma eva. El proceso fue el siguiente:
+Ya con la base hecha nos pusimos a crear nuestro chasis. Utilizamos el contrachapado como material, ya que, pesaba poco pero tenía la resistencia que necesitábamos, y era facil de cortar. Serramos hasta obtener las piezas del tamaño deseado y tras esto las lijamos. Para que tuviese un aspecto mas bonito decidimos pegarle con una pistola de pegamento goma eva. El proceso fue el siguiente:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/chasis_montaje.jpeg)
