@@ -93,3 +93,6 @@ Sin embargo, gracias al profesor [Obijuan](http://www.iearobotics.com/wiki/index
 El resultado fue el siguiente:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/mando_boton.JPG)
+
+El mando mediante el cual se iban a controlar los servos de las ruedas finalmente no se ha utilizado debido a que, de esta manera, sólo uno de los cuatro botones funcionaba. Aun así el mando quedó de la siguiente forma:
+
