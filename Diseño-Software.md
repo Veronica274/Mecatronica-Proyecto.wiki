@@ -37,6 +37,7 @@ A principio este funcionamiento iba a ser más complejo y completo. Los leds en 
 
 <img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/codigo_faros.png">
 
+Ambos leds están conectados al pin DD0 para poder encenderse los dos juntos tan solo utilizando un pin de la placa FPGA.
 
 ## Movimiento de las ruedas
 
