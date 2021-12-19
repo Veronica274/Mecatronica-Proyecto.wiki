@@ -1,4 +1,4 @@
-<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/titulos/home.jpg" width="1000"/>
+<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/titulos/home.jpg" width="750"/>
 
 # Bienvenidos!
 
