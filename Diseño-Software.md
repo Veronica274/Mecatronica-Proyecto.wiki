@@ -10,7 +10,7 @@ Como ya se ha explicado antes, nuestra idea inicial era tener una pinza la cual 
 
 Para llegar a ese movimiento, el código en icestudio fue el siguiente:
 
-<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/codigo_servo_pinza1.png" width="600" height="500">
+<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/codigo_servo_pinza2.png" width="600" height="500">
 
 En esta imagen se puede ver cómo consideramos que el servo tiene dos posiciones: derecha y centro. Cuando está en la posición de centro, es su posición normal, sin haber pulsado el botón. Cuando se pulsa el botón, este manda la señal para que el servo se mueva desde su posición de reposo a la derecha, gracias a las constantes.
 
@@ -31,3 +31,4 @@ De la parte de arriba siempre nos está llegando una señal, por lo que el zumba
 
 ## Movimiento de las ruedas
 
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/movimiento_ruedas.gif)
