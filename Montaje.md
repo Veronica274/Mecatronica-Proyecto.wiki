@@ -51,6 +51,6 @@ Para acoplar la pieza al chasis decidimos usar un tornillo y dos tuercas. Con la
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/taladro_rueda_loca.JPG)
 
-Y el resultado al acoplarlo al chasis:
+Para acoplar la rueda a la pieza de manera que le permitiese girar decidimos usar medio boli y dos tapas. El resultado al acoplarlo al chasis:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/rueda_loca_montada.jpg)
