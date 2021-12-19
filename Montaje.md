@@ -81,8 +81,13 @@ Tras esto decidimos hacer un mando para los botones, lo cual facilitaba su uso d
 Soldar cables parece una tarea sencilla, pero lo cierto esque no lo fue en absoluto; 4 años de software no te preparan para esto. El primer contratiempo que tuvimos fue el problema con el soldador. Teníamos uno pero tenía muchísimo tiempo y estaba quemado, es decir, inservible:
 
 <img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/vista_soldador1.jpeg" width="440" height="330"> <img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/vista_soldador2.jpeg" width="440" height="330">
+
+Entre que el soldador no ponía mucho de su parte y que o no habíamos soldado nunca o hacía mucho tiempo que no lo hacíamos, este fue el primer resultado que obtuvimos:
+
+<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/boton_pegotes_estaño.jpeg" width="440" height="330">
+
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/soldado.JPG)
 
-El resultado fué el siguiente:
+El resultado fue el siguiente:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/mando_boton.JPG)
