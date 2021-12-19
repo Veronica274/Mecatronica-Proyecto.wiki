@@ -40,7 +40,7 @@ Tras esto decidimos acoplar la rueda al servo pero no pudimos porque la impresor
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/segunda_rueda_servo.jpg)
 
-Tras poner los tornillos y las bridas nuesreas ruedas frontales quedaron encajadas de la siguiente manera:
+Tras poner los tornillos y las bridas nuestras ruedas frontales quedaron encajadas de la siguiente manera:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/ruedas_frontales_montadas.JPG)
 
