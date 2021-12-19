@@ -15,7 +15,8 @@ En la wiki publicaremos nuestro progreso con el robot así como las dificultades
 ## Índice
 
 * **Bocetos:** los bocetos iniciales o ideas principales del diseño y funcionamiento del robot.
-* Diseño hardware: 
+* **Diseño 3D:**  las piezas finales junto con su diseño 3D.
+* **Diseño hardware**
 
 
 
