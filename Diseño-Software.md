@@ -1,5 +1,5 @@
 <center>
-> <img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/titulos/diseno_software.jpg" width="700"/>
+<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/titulos/diseno_software.jpg" width="700"/>
 </center>
 
 En este apartado mostraremos y explicaremos el funcionamiento de nuestro robot así como el código utilizado para ello. Todo el código del robot se ha hecho mediante la aplicación [icestudio](https://icestudio.io/).
