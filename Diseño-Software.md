@@ -50,3 +50,7 @@ Para programarlo, nos basamos en la el [código de ejemplo](https://github.com/m
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/codigo_base_servos.png)
 
+Nuestro codigo quedó de la siguiente manera:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/codigo_servos_1.png)
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/codigo_servos_2.png)
