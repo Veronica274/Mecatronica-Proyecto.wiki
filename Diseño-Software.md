@@ -31,4 +31,8 @@ De la parte de arriba siempre nos está llegando una señal, por lo que el zumba
 
 ## Movimiento de las ruedas
 
+Como buen intento de rover, decidimos que nuestro robot pudiera moverse en las cuatro direcciones posibles: hacia delante, atrás, izquierda y derecha, tal y como se puede ver en este vídeo de demostración:
+
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/movimiento_ruedas.gif)
+
+Para hacerlo, seguimos la siguiente idea.
