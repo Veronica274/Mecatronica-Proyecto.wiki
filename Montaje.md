@@ -15,7 +15,7 @@ Esto fué debido a que, a la hora de generar el archivo que le enviábamos a la 
 
 Lo correcto hubiese sido imprimir con el tipo Skirt en lugar de Brim de la siguiente manera:
 
-![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/app_imprimir_corregida_resaltado.png)
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/app_imprimir_corregida_resaltadoo.png)
 
 Vemos resaltado a la izquierda donde podemos rotar la pieza para que la parte con la hendidura para el cabezal quede boca arriba. Por otro lado, vemos resaltado a la derecha como está seleccionado el tipo correcto. Además podemos observar la diferencia en la representación de la pieza a imprimir, ya no tenemos la base bajo toda la pieza.
 
@@ -65,4 +65,4 @@ Ya con la base hecha nos pusimos a crear nuestro chasis. Utilizamos el contracha
 
 Una vez teníamos nuestra base y nuestras piezas del chasis listas comenzamos a acoplar a la base todos los componentes necesarios para que funcionase nuestro robot. Decidimos no montar el chasis aún porque tenerlo de esta manera nos permitía acceder a él más fácilmente.
 
-![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/chasis_montaje_2.jpeg)
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/chasis_montaje_22.jpeg)
