@@ -73,3 +73,7 @@ Una vez teníamos nuestra base y nuestras piezas del chasis listas comenzamos a 
 Conectamos todos los componentes y probamos que funcionaban correctamente.
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/componentes_chasis.JPG)
+
+Tras esto decidimos hacer un mando para lods botones, lo cual facilitaba su uso desde una distancia mayor.
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/mando_boton.JPG)
