@@ -46,3 +46,11 @@ Con esto hecho nos pusimos a imprimir nuestra pieza de acople de las ruedas tras
 El resultado fué el esperado, no tuvimos problemas de impresión. En la siguiente imágen podemos observar como quedó:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/pieza_rueda_loca_resultado.jpg)
+
+Para acoplar la pieza al chasis decidimos usar un tornillo y dos tuercas. Con las dos tuercas conseguíamos que la pieza estuviese ajustada al chasis pero pudiese girar con holgura. Para ponerlos tuvimos que taladrar el agujero de la pieza con una tuerca de 4mm para que entrase el tornillo y las tuercas, y con una tuerca de 8mm para que entrase también el cabezal del tornillo. El proceso fué el siguiente:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/taladro_rueda_loca.JPG)
+
+Y el resultado al acoplarlo al chasis:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/rueda_loca_montada.jpg)
