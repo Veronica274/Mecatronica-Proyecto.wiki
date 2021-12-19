@@ -1,4 +1,6 @@
+<p align="center">
 <img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/titulos/montaje.jpg" width="700"/>
+</p>
 
 En esta página mostramos el montaje de nuestro robot y los problemas que hemos ido teniendo en el trascurso de este.
 
