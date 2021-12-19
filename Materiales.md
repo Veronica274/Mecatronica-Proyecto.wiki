@@ -10,6 +10,6 @@
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/materiales/sensores.png)
 
-# PLaca 
+# [Placa](https://github.com/FPGAwars/Alhambra-II-FPGA) 
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/materiales/placa_edit.jpg)
