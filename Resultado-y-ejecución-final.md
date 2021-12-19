@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/titulos/resultado.jpg" width="700"/>
+</p>
+
 Aquí mostramos el resultado final de nuestro robot, tanto su hardware como su software.
 
 ## Vídeo del funcionamiento general
