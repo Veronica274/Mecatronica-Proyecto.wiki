@@ -1,0 +1,1 @@
+En este apartado mostraremos y explicaremos el funcionamiento de nuestro robot así como el código utilizado para ello.
