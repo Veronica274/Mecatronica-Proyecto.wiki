@@ -16,7 +16,10 @@ En la wiki publicaremos nuestro progreso con el robot así como las dificultades
 
 * **Bocetos:** los bocetos iniciales o ideas principales del diseño y funcionamiento del robot.
 * **Diseño 3D:**  las piezas finales junto con su diseño 3D.
-* **Diseño hardware**
+* **Diseño software:** explicación del código usado para realizar el movimiento del robot además de otras funciones como es la iluminación de los faros.
+* **Materiales:** los materiales utilizados para llevar a cabo la creación del robot.
+* **Montaje:** un apartado redactado en forma de diario sobre el montaje hardware del robot.
+* **Resultado y ejecución final:** como su nombre indica, imágenes y vídeos finales del diseño y funcionamiento del coche.
 
 
 
