@@ -28,3 +28,9 @@ Una vez cambiados los parámetros que causaban el error, nos pusimos a imprimir 
 Pese a tener todo bien configurado en un momento de la impresión una parte de la capa de abajo se levantaba, provocando el orificio para la cinta torica en un lado fuese mas grande que en otro, como podemos ver en la siguiente imagen:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/segunda_rueda_resultado.jpg)
+
+Con este problema, nuestra junta tórica seguía encajando por lo que decidimos usarlas pese a tener ese error.
+
+Tras esto decidimos acoplar la rueda al servo pero no pudimos porque la impresora no habia impreso con la precisión que esperábamos. Por ello, tuvimos que hacer el hueco mas holgado y quitar los cilindros con un cúter. 
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/segunda_rueda_servo.jpg)
