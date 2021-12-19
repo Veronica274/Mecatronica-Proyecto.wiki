@@ -34,9 +34,7 @@ Primeras medidas:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/bocetos/medidas_base_mas_gear.png)
 
-El servo que vamos a utilizar para el movimiento de cerrado y abierto de la pinza es un servo Futaba s3003:
-
-("Insertar servo con mediadas")
+El servo que vamos a utilizar para el movimiento de cerrado y abierto de la pinza es un servo Futaba s3003.
 
 En un principio, la idea era hacer un diseño distinto, con un sólo engranaje que empujara una especie de plataforma dentada, y enconces esta movía la pinza. El diseño sobre papel se tenía muy bien propuesto, pero a la hora de diseñarlo en Freecad, para poder hacer la base serrada (el rectángulo empujado por el engranaje), ví que se necesitaba una plataforma de trabajo aparte en la aplicación de diseño. Intenté instalarla de muchas formas, pero no conseguí que apareciera ni que fuera funcional al arrancar Freecad, por lo que decidí cambiar el diseño de la pinza.
 
