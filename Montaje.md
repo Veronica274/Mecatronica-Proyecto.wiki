@@ -34,3 +34,7 @@ Con este problema, nuestra junta tórica seguía encajando por lo que decidimos 
 Tras esto decidimos acoplar la rueda al servo pero no pudimos porque la impresora no habia impreso con la precisión que esperábamos. Por ello, tuvimos que hacer el hueco mas holgado y quitar los cilindros con un cúter. 
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/segunda_rueda_servo.jpg)
+
+Tras poner los tornillos y las bridas nuesreas ruedas frontales quedaron encajadas de la siguiente manera:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/ruedas_frontales_montadas.JPG)
