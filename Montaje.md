@@ -96,4 +96,4 @@ El resultado fue el siguiente:
 
 El mando mediante el cual se iban a controlar los servos de las ruedas finalmente no se ha utilizado debido a que, de esta manera, sólo uno de los cuatro botones funcionaba. Aun así el mando quedó de la siguiente forma:
 
-<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/vista_mando1.jpeg" width="240" height="330"> <img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/vista_mando2.jpeg" width="240" height="330">
+<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/vista_mando1.jpeg" width="340" height="330"> <img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/vista_mando2.jpeg" width="340" height="330">
