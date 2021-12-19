@@ -14,7 +14,8 @@ En la wiki publicaremos nuestro progreso con el robot así como las dificultades
 
 ## Índice
 
-### Diseño
+### Bocetos: los bocetos iniciales o ideas principales del diseño y funcionamiento del robot.
+### Diseño hardware: 
 
 
 
