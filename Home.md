@@ -1,4 +1,4 @@
-![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/titulos/home.jpg)
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/titulos/home.jpg | width=100))
 
 # Bienvenidos!
 
