@@ -8,7 +8,7 @@ En un principio, nuestro robot iba a tener un funcionamiento ligeramente diferen
 
 ## Movimiento del servo de la pinza
 
-Como ya se ha explicado antes, nuestra idea inicial era tener una pinza la cual se abriría y cerraría gracias al movimiento de un servo. Aunque no haya sifo posible imprimir la pieza, el código para su movimiento sí ha sido programado, y aquí está el resultado:
+Como ya se ha explicado antes, nuestra idea inicial era tener una pinza la cual se abriría y cerraría gracias al movimiento de un servo. Aunque no haya sido posible imprimir la pieza, el código para su movimiento sí ha sido programado, y aquí está el resultado:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/movimiento_pinza1.gif)
 
