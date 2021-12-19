@@ -1,4 +1,4 @@
-En este apartado mostraremos y explicaremos el funcionamiento de nuestro robot así como el código utilizado para ello. Todo el código del robot se ha hecho mediante la aplicación icestudio
+En este apartado mostraremos y explicaremos el funcionamiento de nuestro robot así como el código utilizado para ello. Todo el código del robot se ha hecho mediante la aplicación [icestudio](https://icestudio.io/).
 
 En un principio, nuestro robot iba a tener un funcionamiento ligeramente diferente al que finalmente ha acabado teniendo. Esto se debe a problemas de interferencias en cuanto ha habido más conexiones de lo normal o más componentes de los que se aceptaría sin usar threads.
 
