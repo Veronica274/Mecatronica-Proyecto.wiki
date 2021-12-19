@@ -20,3 +20,7 @@ Lo correcto hubiese sido imprimir con el tipo Skirt en lugar de Brim de la sigui
 Vemos resaltado a la izquierda donde podemos rotar la pieza para que la parte con la hendidura para el cabezal quede boca arriba. Por otro lado, vemos resaltado a la derecha como está seleccionado el tipo correcto. Además podemos observar la diferencia en la representación de la pieza a imprimir, ya no tenemos la base bajo toda la pieza.
 
 Decidimos aprovechar esta rueda para una de las ruedas traseras, ya que estas no necesitaban de orificio para encajar el servo, simplemente de un agujero central el cual se había hecho sin problema.
+
+Una vez cambiados los parámetros que causaban el error, nos pusimos a imprimir nuestro segundo intento de rueda delantera. Con este obtuvimos el siguiente error:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/segunda_rueda_impresi%C3%B3n.jpg)
