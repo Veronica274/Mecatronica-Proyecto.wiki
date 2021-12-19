@@ -62,3 +62,7 @@ Con esto ya teníamos nuestro, aún sin montar, chasis y sus, finalmente, tres r
 Ya con la base hecha nos pusimos a crear nuestro chasis. Utilizamos el contrachapado como material, ya que, pesaba poco pero tenía la resistencia que necesitábamos, y era facil de cortar. Serramos hasta obtener las piezas del tamaño deseado y tras esto las lijamos. Para que tuviese un aspecto mas bonito decidimos pegarle con una pistola de pegamento goma eva. El proceso fue el siguiente:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/chasis_montaje.jpeg)
+
+Una vez teníamos nuestra base y nuestras piezas del chasis listas comenzamos a acoplar a la base todos los componentes necesarios para que funcionase nuestro robot. Decidimos no montar el chasis aún porque tenerlo de esta manera nos permitía acceder a él más fácilmente.
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/chasis_montaje_2.jpeg)
