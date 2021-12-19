@@ -12,4 +12,6 @@ Para llegar a ese movimiento, el código en icestudio fue el siguiente:
 
 <img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/codigo_servo_pinza1.png" width="600" height="500">
 
+En esta imagen se puede ver cómo consideramos que el servo tiene dos posiciones: derecha y centro. Cuando está en la posición de centro, es su posición normal, sin haber pulsado el botón. Cuando se pulsa el botón, este manda la señal para que el servo se mueva desde su posición de reposo a la derecha, gracias a las constantes.
 
+El multiplexor selecciona qué posición se le envía al servo, y dependiendo de esta, el servo se moverá en una dirección o en la otra.
