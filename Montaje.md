@@ -24,3 +24,7 @@ Decidimos aprovechar esta rueda para una de las ruedas traseras, ya que estas no
 Una vez cambiados los parámetros que causaban el error, nos pusimos a imprimir nuestro segundo intento de rueda delantera. Con este obtuvimos el siguiente error:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/segunda_rueda_impresi%C3%B3n.jpg)
+
+Pese a tener todo bien configurado en un momento de la impresión una parte de la capa de abajo se levantaba, provocando el orificio para la cinta torica en un lado fuese mas grande que en otro, como podemos ver en la siguiente imagen:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/segunda_rueda_resultado.jpg)
