@@ -7,7 +7,7 @@ En la siguiente imagen vemos el primer intento de impresión de una de las rueda
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/primera_rueda_impresi%C3%B3n.jpg)
 
 Como resultado no obtuvimos lo esperado, la rueda quedó de la siguiente manera:
-![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/primera_rueda_resultadoo.jpg)
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/primera_rueda_resultado.jpg)
 
 Esto fué debido a que, a la hora de generar el archivo que le enviábamos a la impresora para que ésta imprimiese la pieza, dejamos todos los parámetros como venían por defecto. Esto implicó imprimir en tipo Brim, lo que hacía que se imprimiese un soporte por debajo de toda nuestra pieza. Además, la imprimimos de manera que la parte que tenía el agujero para el cabezal del servo estuviese boca abajo, por ello el soporte tapaba todo. En la siguiente imagen podemos verlo:
 
@@ -65,4 +65,4 @@ Ya con la base hecha nos pusimos a crear nuestro chasis. Utilizamos el contracha
 
 Una vez teníamos nuestra base y nuestras piezas del chasis listas comenzamos a acoplar a la base todos los componentes necesarios para que funcionase nuestro robot. Decidimos no montar el chasis aún porque tenerlo de esta manera nos permitía acceder a él más fácilmente.
 
-![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/chasis_montaje_22.jpeg)
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/chasis_montaje_2.jpeg)
