@@ -84,7 +84,7 @@ Soldar cables parece una tarea sencilla, pero lo cierto esque no lo fue en absol
 
 Entre que el soldador no ponía mucho de su parte y que o no habíamos soldado nunca o hacía mucho tiempo que no lo hacíamos, este fue el primer resultado que obtuvimos:
 
-<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/boton_pegotes_estaño.jpeg" width="440" height="330">
+<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/boton_pegotes_estaño.jpeg" width="340" height="330">
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/soldado.JPG)
 
