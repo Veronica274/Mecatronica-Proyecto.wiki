@@ -11,4 +11,4 @@ Como ya se ha explicado antes, nuestra idea inicial era tener una pinza la cual 
 Para llegar a ese movimiento, el código en icestudio fue el siguiente:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/codigo_servo_pinza1.png)
-<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/codigo_servo_pinza1.png" width="430" height="250">
+<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/codigo_servo_pinza1.png" width="600" height="500">
