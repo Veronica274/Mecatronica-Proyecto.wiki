@@ -1,3 +1,5 @@
+<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/titulos/montaje.jpg" width="700"/>
+
 En esta página mostramos el montaje de nuestro robot y los problemas que hemos ido teniendo en el trascurso de este.
 
 Comenzamos imprimiendo las ruedas que habíamos diseñado. Para ello utilizamos una imresora BCN 3D Sigma D25 y el software [BCN3D Stratos](https://www.bcn3d.com/es/bcn3d-stratos/).
