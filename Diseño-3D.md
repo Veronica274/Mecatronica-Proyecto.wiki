@@ -136,6 +136,8 @@ Finalmente este es el diseño final de la pinza:
 
 Se ha añadido un fichero "Printong Plate" para tener ahí todas las piezas necesarias y ordenadas para la impresión de la pinza:
 
+# [Printing Plate](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/printing_plate.FCStd)
+
 <img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista1_printing_plate.png" width="400" height="280"> <img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vista2_printing_plate.png" width="400" height="280">
 
 
