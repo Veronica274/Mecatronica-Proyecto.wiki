@@ -54,3 +54,7 @@ Para acoplar la pieza al chasis decidimos usar un tornillo y dos tuercas. Con la
 Para acoplar la rueda a la pieza de manera que le permitiese girar decidimos usar medio boli y dos tapas. El resultado al acoplarlo al chasis:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/rueda_loca_montada.jpg)
+
+Con esto ya teníamos nuestro, aún sin montar, chasis y sus, finalmente, tres ruedas. Esto fué debido a que no teníamos acceso total a una impresora 3D y las piezas tardaban bastante en imprimirse por lo que, en el tiempo que tuvimos acceso a la impresora, solo pudimos imprimir 3 ruedas. Estas quedaron de la siguiente manera:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/chasis_ruedas.jpeg)
