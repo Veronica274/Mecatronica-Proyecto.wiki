@@ -1,0 +1,1 @@
+Aquí mostramos el resultado final de nuestro robot, tanto su hardware como su software.
