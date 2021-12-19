@@ -6,6 +6,8 @@ En este apartado mostraremos y explicaremos el funcionamiento de nuestro robot a
 
 En un principio, nuestro robot iba a tener un funcionamiento ligeramente diferente al que finalmente ha acabado teniendo. Esto se debe a problemas de interferencias en cuanto ha habido más conexiones de lo normal o más componentes de los que se aceptaría sin usar threads.
 
+Podéis encontrar el código que explicaremos a continuación [aquí](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/software_codigo.ice).
+
 ## Movimiento del servo de la pinza
 
 Como ya se ha explicado antes, nuestra idea inicial era tener una pinza la cual se abriría y cerraría gracias al movimiento de un servo. Aunque no haya sido posible imprimir la pieza, el código para su movimiento sí ha sido programado, y aquí está el resultado:
