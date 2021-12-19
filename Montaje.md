@@ -86,6 +86,8 @@ Entre que el soldador no ponía mucho de su parte y que o no habíamos soldado n
 
 <img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/boton_pegotes_estaño.jpeg" width="240" height="330">
 
+Sin embargo, gracias al profesor [Obijuan](http://www.iearobotics.com/wiki/index.php?title=Obijuan_Academy), que nos prestó su soldador, pudimos soldar los componentes que qeríamos.
+
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/soldado.JPG)
 
 El resultado fue el siguiente:
