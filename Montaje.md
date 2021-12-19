@@ -41,4 +41,8 @@ Tras poner los tornillos y las bridas nuesreas ruedas frontales quedaron encajad
 
 Con esto hecho nos pusimos a imprimir nuestra pieza de acople de las ruedas traseras al chasis:
 
-![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/pieza_rueda_loca_impresion.jpg)
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/pieza_rueda_loca_impresion.jpg) 
+
+El resultado fué el esperado, no tuvimos problemas de impresión. En la siguiente imágen podemos observar como quedó:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/pieza_rueda_loca_resultado.jpg)
