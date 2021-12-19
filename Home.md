@@ -1,3 +1,5 @@
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/titulos/home.jpg)
+
 # Bienvenidos!
 
 Somos [Verónica Tornero Ecija](https://github.com/Veronica274) e [Irene Bandera Moreno](https://github.com/irenebm), estudiantes de 4º de [Ingeniería de Robótica Software](https://www.urjc.es/universidad/calidad/3099-ingenieria-de-robotica-software) de la Universidad Rey Juan Carlos. Aqui vamos a ir mostrando la evolución del proyecto que tenemos que realizar para la asignatura de mecatrónic. La practica consiste en desarrollar un robot desde 0, incluyendo idea, diseño y montaje.
