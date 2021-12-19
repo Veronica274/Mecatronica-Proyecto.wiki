@@ -1,4 +1,4 @@
-<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/titulos/diseno_3d.jpg" width="1000"/>
+<img src="https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/titulos/diseno_3d.jpg" width="750"/>
 
 Esta sección está dedicada a mostrar la versión final 3D de las piezas y partes que componen nuestro robot. Todos los diseños han sido realizados en [FreeCAD](https://www.freecadweb.org/).
 
