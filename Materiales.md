@@ -9,3 +9,7 @@
 # Sensores
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/materiales/sensores.png)
+
+# PLaca 
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/materiales/placa_edit.jpg)
