@@ -46,5 +46,7 @@ Como buen intento de rover, decidimos que nuestro robot pudiera moverse en las c
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/movimiento_ruedas.gif)
 
-Para hacerlo, seguimos la siguiente idea.
+Para programarlo, nos basamos en la el [código de ejemplo](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L08/Examples/servos.ice) que encontramos en el repo de la asignatura. Este simplemente movía un servo en una dirección pero nos fué suficiente para entender la idea y poder implementarlo en las cuatro direcciones:
+
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/codigo_base_servos.png)
 
