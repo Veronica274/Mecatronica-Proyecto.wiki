@@ -31,6 +31,10 @@ Aquí está el código que usamos:
 
 De la parte de arriba siempre nos está llegando una señal, por lo que el zumbador sólo sonará si el sensor IR detecta algo, es decir, si le llega un uno a la puerta lógica AND.
 
+## Luces de los faros
+
+A principio este funcionamiento iba a ser más complejo y completo. Los leds en la parte delantera del chásis brillarían sólo si no le llega luz a un sensor LDR que también iría en esa parte del chásis, como se ha podido ver en el apartado del montaje. Sin embargo, como ya se ha visto que no todo lo que parece fácil lo es realmente, no pudimos hacer funcionar esa idea. No sabemos si fue por la cantidad de actuadores y sensores ya conectados en la placa, o esque simplemente no dimos con la forma correcta de programarlo, pero no se pudo llevar a cabo. Por este motivo decidimos que, ya que habíamos hecho los agujeros en la goma eva y en la madera, pues que aprovecharíamos los leds. Así fue cómo porgramamos un código más sencillo en el que 
+
 ## Movimiento de las ruedas
 
 Como buen intento de rover, decidimos que nuestro robot pudiera moverse en las cuatro direcciones posibles: hacia delante, atrás, izquierda y derecha, tal y como se puede ver en este vídeo de demostración:
@@ -38,3 +42,4 @@ Como buen intento de rover, decidimos que nuestro robot pudiera moverse en las c
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/codigo/movimiento_ruedas.gif)
 
 Para hacerlo, seguimos la siguiente idea.
+
