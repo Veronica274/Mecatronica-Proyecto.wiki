@@ -74,7 +74,7 @@ al agregar la pieza diseñada a la rueda obtendríamos el siguiente resultado:
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/vistas_rueda_trasera_pieza.png)
 
-# Pinza
+# [Pinza](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/3d/diseño_pinza.FCStd)
 
 El diseño de esta pinza no es ni mucho algo fuera de lo normal, hay muchos diseños parecidos. Sin embargo, se está diseñando desde cero, lo que hace que su diseño y modelado sea más complicado de lo que parece.
 
