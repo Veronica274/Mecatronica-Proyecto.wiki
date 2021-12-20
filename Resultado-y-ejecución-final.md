@@ -15,4 +15,5 @@ Aquí mostramos el resultado final de nuestro robot, tanto su hardware como su s
 
 ![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/imagen_final2.jpeg)
 
+![](https://github.com/Veronica274/Mecatronica-Proyecto/blob/main/montaje/robot_final.jpg)
 
